@@ -11,7 +11,7 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
 
 ## Short-term
 - Online documentation
-  - Basic gameplay
+  - Basic gameplay/features
   - Common issues
   - Configuration
   - Commands
