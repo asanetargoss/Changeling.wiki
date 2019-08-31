@@ -20,7 +20,7 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
 
 ## Long-term
 - More skills and abilities for vanilla mobs
-- Fix bugs caused by select cross-mod compatibility issues
+- Fix non-high-priority bugs caused by select cross-mod compatibility issues
 - Other select bugfixes
 
 ## Under consideration
