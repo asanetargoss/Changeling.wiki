@@ -2,7 +2,7 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
 
 ## Ongoing
 - Monitoring bugs and feature requests on the [Issue Tracker](https://github.com/asanetargoss/Changeling/issues), and other places if it's practical
-- Monitoring pull requests and other offers from players and developers to contribute to the mod
+- Monitoring [pull requests](https://github.com/asanetargoss/Changeling/pulls) and other offers from players and developers to contribute to the mod
 
 ## High Priority
 - Fix crashes
@@ -16,6 +16,7 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
   - Configuration
   - Commands
   - API for other modders to create add-ons which add new skills and abilities
+  - Guidelines on how to contribute to the mod
 
 ## Long-term
 - More skills and abilities for vanilla mobs
@@ -24,4 +25,5 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
 
 ## Under consideration
 - New API features
+- Improved features for developing with the mod
 - Better default behavior for unsupported mobs
