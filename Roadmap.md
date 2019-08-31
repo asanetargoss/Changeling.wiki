@@ -1,7 +1,7 @@
 This roadmap is meant to give an idea of the current scope of Changeling. This list is not a guarantee that any particular bug or feature will be worked on in any given period of time. Use it as a guideline for what to expect from the mod.
 
 ## Ongoing
-- Monitoring bugs and feature requests on the [Issue Tracker](https://github.com/asanetargoss/Changeling/issues), and other places if it's practical
+- Monitoring bugs and feature requests on the [issue tracker](https://github.com/asanetargoss/Changeling/issues), and other places if it's practical
 - Monitoring [pull requests](https://github.com/asanetargoss/Changeling/pulls) and other offers from players and developers to contribute to the mod
 - Keeping in-sync with Metamorph's code
 
