@@ -24,6 +24,6 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
 - Other select bugfixes
 
 ## Under consideration
-- New API features
+- New API/configuration features
 - Improved features for developing with the mod
 - Better default behavior for unsupported mobs
