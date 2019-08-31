@@ -2,6 +2,7 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
 
 ## Ongoing
 - Monitoring bugs and feature requests on the [Issue Tracker](https://github.com/asanetargoss/Changeling/issues), and other places if it's practical
+- Monitoring pull requests or other offers from players and developers to contribute to the mod
 
 ## High Priority
 - Fix crashes
