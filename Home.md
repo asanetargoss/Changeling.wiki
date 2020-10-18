@@ -2,7 +2,7 @@ Documentation on the Changeling wiki is TODO. See the Roadmap for the future of 
 
 As of 1.2.3, Changeling has new survival morphing controls. Read about them here:
 
-[Controls](https://github.com/asanetargoss/Changeling/wiki/Controls.md)
+[Controls](https://github.com/asanetargoss/Changeling/wiki/Controls)
 
 Changeling 1.2.3+ also supports sparse configuration. Feature differences between Metamorph and Changeling are TODO.
 
