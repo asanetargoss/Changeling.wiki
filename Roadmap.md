@@ -12,7 +12,6 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
 
 ## Short-term
 - Online documentation
-  - Basic gameplay/features
   - Common issues
   - Configuration
   - Commands
@@ -27,4 +26,3 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
 ## Under consideration
 - New API/configuration features
 - Improved features for developing with the mod
-- Better default behavior for unsupported mobs

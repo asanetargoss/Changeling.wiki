@@ -1,11 +1,5 @@
-Documentation on the Changeling wiki is TODO. See the Roadmap for the future of Changeling.
+Documentation on the Changeling wiki is TODO. See the [Roadmap](https://github.com/asanetargoss/Changeling/wiki/Roadmap) for the future of Changeling.
 
-As of 1.2.3, Changeling has new survival morphing controls. Read about them here:
-
-[Controls](https://github.com/asanetargoss/Changeling/wiki/Controls)
-
-Changeling 1.2.3+ also supports sparse configuration. Feature differences between Metamorph and Changeling are TODO.
-
-For missing information, please visit the Metamorph wiki. Changeling is based off of Metamorph, so most information should still apply:
-
-https://github.com/mchorse/metamorph/wiki/
+- [Guide to controls in Changeling](https://github.com/asanetargoss/Changeling/wiki/Controls)
+- [Differences between Changeling and Metamorph](https://github.com/asanetargoss/Changeling/wiki/Changeling-vs-Metamorph)
+- See [the Metamorph wiki](https://github.com/mchorse/metamorph/wiki/) for other documentation. Since Changeling is based off Metamorph, most of the information should still apply.
