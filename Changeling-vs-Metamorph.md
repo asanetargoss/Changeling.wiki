@@ -39,6 +39,7 @@ Changeling occassionally adds new changes from Metamorph, however Metamorph no l
 ### Additional crash fixes
 
 - Crash prevention for entity sounds in third-party mobs
+- (DominionLib) Startup crash fix
 
 ### Additional bugfixes
 
