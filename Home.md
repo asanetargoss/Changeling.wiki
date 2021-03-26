@@ -2,4 +2,14 @@ Documentation on the Changeling wiki is TODO. See the [Roadmap](https://github.c
 
 - [Guide to controls in Changeling](https://github.com/asanetargoss/Changeling/wiki/Controls)
 - [Differences between Changeling and Metamorph](https://github.com/asanetargoss/Changeling/wiki/Changeling-vs-Metamorph)
+- Config documentation is TODO; here are some tips:
+    - Config option descriptions are available in-game using your DominionLib dashboard keybind, which is `0` by default
+    - On some versions of Changeling, in the Controls menu, the dashboard keybind setting may be under the McLib section rather than the DominionLib section
+    - The Metamorph wiki has some information about configuration
+    - There is one other modpack I know of which uses advanced morphing configuration features called [Starlight RPG](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mod-packs/2908462-starlight-rpg-quests-unlockable-transformations). It may be useful as a reference.
+- Mod development documentation for add-ons is TODO; here are a list of known mods which currently use Changeling or its upstream base mod Metamorph:
+    - [Ensoulomancy](https://github.com/ZeroPoints/Ensoulomancy)
+    - [Hardcore Alchemy](https://github.com/asanetargoss/HardcoreAlchemy)
+    - [Chameleon](https://github.com/mchorse/chameleon)
+    - [Blockbuster](https://github.com/mchorse/blockbuster)
 - See [the Metamorph wiki](https://github.com/mchorse/metamorph/wiki/) for other documentation. Since Changeling is based off Metamorph, most of the information should still apply.
