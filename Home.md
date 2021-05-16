@@ -13,3 +13,4 @@ Documentation on the Changeling wiki is TODO. See the [Roadmap](https://github.c
     - [Chameleon](https://github.com/mchorse/chameleon)
     - [Blockbuster](https://github.com/mchorse/blockbuster)
 - See [the Metamorph wiki](https://github.com/mchorse/metamorph/wiki/) for other documentation. Since Changeling is based off Metamorph, most of the information should still apply.
+- [How to contribute to Changeling](./How-to-Contribute.md)
