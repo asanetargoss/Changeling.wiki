@@ -44,8 +44,8 @@ If you want to port Changeling to later Minecraft versions, please discuss so we
 
 Changeling's branch system works like this:
 
-- `master`, `1.11` and `1.12` are copies of the identically named branches from the metamorph repository. They represent Minecraft versions 1.10, 1.11, and 1.12 respectively
-- `downstream-master`, `downstream-1.11`, and `downstream-1.12` are successive backports of new metamorph code to earlier Minecraft versions while retaining the metamorph name and not adding any new features/fixes. `downstream-1.12` is, for now, identical to `1.12`.
+- `master`, `1.11` and `1.12` are (possibly out of date) snapshots of the identically named branches from the metamorph repository. They represent Minecraft versions 1.10, 1.11, and 1.12 respectively
+- `downstream-master`, `downstream-1.11`, and `downstream-1.12` are successive backports of new metamorph code to earlier Minecraft versions while retaining the metamorph name and not adding any new features/fixes. `downstream-1.12` is a snapshot of `1.12` at some point, whatever is currently being ported.
 - `changeling-master`, `changeling-1.11`, and `changeling-1.12` rename the mod and contain all the features/bugfixes not directly related to porting
 - `changeling-master` pulls from `downstream-master`. Most features/bugfixes are added/tested in this branch before being ported to later Minecraft versions.
 - `changeling-1.11` and `changeling-1.12` pull from their respective downstream branch and from the changeling branch of the previous Minecraft version. `git merge --ours` and a few other git hacks are used to keep the merge process clean and avoid redundant porting. Features/bugfixes specific to later Minecraft versions are added to the branch on the oldest Minecraft version that makes sense.
