@@ -10,14 +10,13 @@ You should use Changeling (and DominionLib) if:
 
 - You are playing in survival mode
 - You are creating a modpack
-- You want to make an add-on to improve gameplay
+- You want to make an add-on
 - You want to submit pull requests
 
 You should use Metamorph (and McLib) if:
 
 - You are using Minecraft for machinimas or roleplay
 - You need to use other mods by McHorse like Blockbuster and Aperture
-- You want to make an add-on for cinematic purposes
 
 ## Changeling-exclusive features and fixes
 
