@@ -14,7 +14,13 @@ There are few properties that are available for configuration:
 - Hostility (`hostile`, boolean, by default is `false`) – allows to specify whether hostile mobs will attack the player. If player attacks a hostile mob, they will fight back.
 - First-person hand rendering (`hands`, boolean, by default `false`) – allows to specify whether to render hands in first person. The algorithm isn't optimal for finding hands, so this gives you ability to control whether you want to see hands.
 
-By default, vanilla morphs have some default morph configuration in the mod. [Here](https://github.com/asanetargoss/Changeling/blob/changeling-master/src/main/resources/assets/metamorph/morphs.json) is the default morph configuration. Those values might change in the future.
+By default, vanilla morphs have some default morph configuration in the mod. Here are the default morph configurations for the current Changeling versions:
+
+- [changeling-master (1.10)](https://github.com/asanetargoss/Changeling/blob/changeling-master/src/main/resources/assets/metamorph/morphs.json)
+- [1.11](https://github.com/asanetargoss/Changeling/blob/changeling-1.11/src/main/resources/assets/metamorph/morphs.json)
+- [1.12](https://github.com/asanetargoss/Changeling/blob/changeling-1.12/src/main/resources/assets/metamorph/morphs.json)
+
+These values may change in the future.
 
 To configure a morph, you'll need to add an entry of morph configuration in the file `morphs.json`, which is located in Changeling's config folder (`.minecraft/config/metamorph`). `morphs.json` should have JSON map/object as a root element. By default, its content is an empty map element:
 
