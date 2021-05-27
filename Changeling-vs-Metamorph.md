@@ -21,7 +21,7 @@ You should use Metamorph (and McLib) if:
 
 ## Changeling-exclusive features and fixes
 
-Changeling occassionally adds new changes from Metamorph, however Metamorph no longer adds new changes from Changeling. So, the reasons to use Changeling over Metamorph for survival purposes will likely grow over time. If you are still unsure about switching from Metamorph to Changeling, this section may help you decide.
+Metamorph is no longer maintained. So, the reasons to use Changeling over Metamorph for survival purposes will likely grow over time. If you are still unsure about switching from Metamorph to Changeling, this section may help you decide.
 
 ### General differences
 
