@@ -1,3 +1,5 @@
+**Note:** As of 2021-04-24, [McHorse is no longer working on Metamorph and related mods](https://github.com/mchorse/metamorph/issues/275). However, this document still applies for now, until someone volunteers to maintain McHorse's cinematic mods (Blockbuster, Aperture, etc).
+
 This page is created to help you decide whether Metamorph or Changeling is right for you.
 
 Changeling is based on Metamorph. Like Metamorph, Changeling uses the same mod id ('metamorph') and thus has many of the same features and similar API. Add-ons made for Changeling will usually also work for Metamorph, and vice-versa, however compatibility is not guaranteed. Likewise, the config and save file formats will likely be similar, but not the same. Depending on your use case, one mod will provide a better experience than the other.
@@ -9,14 +11,13 @@ You should use Changeling (and DominionLib) if:
 - You are playing in survival mode
 - You are creating a modpack
 - You want to make an add-on to improve gameplay
-- You want to submit pull requests for gameplay-related features
+- You want to submit pull requests
 
 You should use Metamorph (and McLib) if:
 
 - You are using Minecraft for machinimas or roleplay
 - You need to use other mods by McHorse like Blockbuster and Aperture
 - You want to make an add-on for cinematic purposes
-- You want to submit pull requests for cinema-related features
 
 ## Changeling-exclusive features and fixes
 
