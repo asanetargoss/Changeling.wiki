@@ -13,10 +13,8 @@ This roadmap is meant to give an idea of the current scope of Changeling. This l
 ## Short-term
 - Online documentation
   - Common issues
-  - Configuration
   - Commands
   - API for other modders to create add-ons which could add new skills, abilities, modded mob support, survival/balance features, etc
-  - Guidelines on how to contribute to the mod
 
 ## Long-term
 - More skills and abilities for vanilla mobs
