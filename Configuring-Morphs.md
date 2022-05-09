@@ -22,6 +22,8 @@ By default, vanilla morphs have some default morph configuration in the mod. Her
 
 These values may change in the future.
 
+If speed or health is not defined for an entity morph, it will default to the value for the entity.
+
 To configure a morph, you'll need to add an entry of morph configuration in the file `morphs.json`, which is located in Changeling's config folder (`.minecraft/config/metamorph`). `morphs.json` should have JSON map/object as a root element. By default, its content is an empty map element:
 
 ```json
