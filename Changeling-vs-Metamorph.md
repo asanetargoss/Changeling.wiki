@@ -1,5 +1,3 @@
-**Note:** As of 2021-04-24, [McHorse said he is quitting modding Metamorph and other mods](https://github.com/mchorse/metamorph/issues/275). However, this document still applies for now, until someone volunteers to maintain McHorse's cinematic mods (Blockbuster, Aperture, etc).
-
 This page is created to help you decide whether Metamorph or Changeling is right for you.
 
 Changeling is based on Metamorph. Like Metamorph, Changeling uses the same mod id ('metamorph') and thus has many of the same features and similar API. Add-ons made for Changeling will usually also work for Metamorph, and vice-versa, however compatibility is not guaranteed. Likewise, the config and save file formats will likely be similar, but not the same. Depending on your use case, one mod will provide a better experience than the other.
@@ -20,7 +18,7 @@ You should use Metamorph (and McLib) if:
 
 ## Changeling-exclusive features and fixes
 
-Metamorph will soon no longer be maintained. So, the reasons to use Changeling over Metamorph for survival purposes will likely grow over time. If you are still unsure about switching from Metamorph to Changeling, this section may help you decide.
+The reasons to use Changeling over Metamorph for survival purposes will likely grow over time. If you are still unsure about switching from Metamorph to Changeling, this section may help you decide.
 
 ### General differences
 
