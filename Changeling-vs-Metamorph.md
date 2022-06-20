@@ -8,21 +8,20 @@ You should use Changeling (and DominionLib) if:
 
 - You are playing in survival mode
 - You are creating a modpack
-- You want to make an add-on
-- You want to submit pull requests
 
 You should use Metamorph (and McLib) if:
 
 - You are using Minecraft for machinimas or roleplay
-- You need to use other mods by McHorse like Blockbuster and Aperture
+- You need to use other mods in the Metamorph family such as Blockbuster and Aperture
 
 ## Changeling-exclusive features and fixes
 
-The reasons to use Changeling over Metamorph for survival purposes will likely grow over time. If you are still unsure about switching from Metamorph to Changeling, this section may help you decide.
+The Changeling and Metamorph code have diverged somewhat. While there is renewed interest by the new Metamorph maintainers in Changeling's additions being incorporated upstream, it will take time to incorporate them, and some things will always be different.
 
-### General differences
+### Things that will always be different
 
 - **Version availability** - Changeling has more up-to-date builds for 1.10.2 and 1.11.2, in addition to 1.12.2 builds
+- **Survival-focused testing** - Some basic survival morph features are usually tested and fixed before a version of Changeling is released
 
 ### Additional quality-of-life features
 
